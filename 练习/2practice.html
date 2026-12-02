@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>练习2</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .box {
+            width: 1000px;
+            margin: 0 auto;
+            gap: 20px;
+            display: flex;
+        }
+
+        .card {
+            width: 270px;
+            border: 1px solid #E5E5E5;
+            padding: 24px;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            border-radius: 4px;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #C0392B;
+            font-size: 12px;
+            margin-top: auto;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            color: #222;
+            padding-bottom: 12px;
+
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="card">
+            <h3>HTML 基础</h3>
+            <p>语义化标签、表单控件、音视频。结构写对，后面的样式才有地方可落</p>
+            <a href="#">查看详情&rarr;</a>
+        </div>
+        <div class="card">
+            <h3>CSS布局</h3>
+            <p>盒模型、浮动、定位、flex。这一章决定你能不能把一张设计稿还原出来，也是整个前端最需要练手感的阶段，值得在这里多花时间。</p>
+            <a href="#">查看详情&rarr;</a>
+        </div>
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>变量、函数、数组、DOM、事件。页面从“能看”变成“能用”的分界线，从这里开始你会写出真正会动的东西。</p>
+            <a href="#">查看详情&rarr;</a>
+        </div>
+    </div>
+</body>
+
+</html>
