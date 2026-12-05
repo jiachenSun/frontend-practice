@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>练习3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        body {
+            background-color: #f5f6f8;
+        }
+
+        .box {
+            width: 1100px;
+            margin: 50px auto;
+            overflow: hidden;
+        }
+
+        .box ul li {
+            position: relative;
+            overflow: hidden;
+            float: left;
+            width: 258px;
+            border: 1px solid #e5e5e5;
+            background-color: #fff;
+            border-radius: 6px;
+            margin-right: 20px;
+        }
+
+        .images {
+            width: 100%;
+            height: 160px;
+            background-color: #dfe6ee;
+        }
+
+        .images p {
+            text-align: center;
+            line-height: 160px;
+        }
+
+        .box ul li h3 {
+            font-size: 16px;
+            color: #333;
+            line-height: 24px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .title {
+            padding: 14px 16px 16px;
+        }
+
+        .title p {
+            margin-top: 10px;
+        }
+
+        .price span {
+            font-size: 18px;
+            color: #e4393c;
+            font-weight: 700;
+        }
+
+        .price del {
+            margin-left: 8px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        .title a {
+            display: inline-block;
+            margin-top: 12px;
+            color: #666;
+            font-size: 12px;
+        }
+
+        .triangle {
+            display: inline-block;
+            width: 0;
+            height: 0;
+            border-top: 4px solid transparent;
+            border-bottom: 4px solid transparent;
+            border-left: 5px solid #666;
+            vertical-align: middle;
+            margin-left: 8px;
+        }
+
+        .jiaobiao {
+            position: absolute;
+            top: 0;
+            right: -1px;
+            width: 56px;
+            height: 22px;
+            background-color: #e4393c;
+            border-bottom-left-radius: 6px;
+        }
+
+        .jiaobiao span {
+            display: block;
+            font-size: 12px;
+            text-align: center;
+            line-height: 22px;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <ul>
+            <li>
+                <div class="jiaobiao">
+                    <span>热销</span>
+                </div>
+                <div class="images">
+                    <p>封面图260*160</p>
+                </div>
+                <div class="title">
+                    <h3>无线蓝牙耳机 降噪入耳式超级好</h3>
+                    <p class="price">
+                        <span>￥199.00</span>
+                        <del>￥299.00</del>
+                    </p>
+                    <a href="#">查看详情</a>
+                    <div class="triangle"></div>
+                </div>
+            </li>
+            <li>
+                <div class="jiaobiao">
+                    <span>热销</span>
+                </div>
+                <div class="images">
+                    <p>封面图260*160</p>
+                </div>
+                <div class="title">
+                    <h3>机械键盘87键</h3>
+                    <p class="price">
+                        <span>￥329.00</span>
+                        <del>￥459.00</del>
+                    </p>
+                    <a href="#">查看详情</a>
+                    <div class="triangle"></div>
+                </div>
+            </li>
+            <li>
+                <div class="jiaobiao">
+                    <span>热销</span>
+                </div>
+                <div class="images">
+                    <p>封面图260*160</p>
+                </div>
+                <div class="title">
+                    <h3>人体工学椅 护腰办公椅家用的hhh</h3>
+                    <p class="price">
+                        <span>￥699.00</span>
+                        <del>￥1099.00</del>
+                    </p>
+                    <a href="#">查看详情</a>
+                    <div class="triangle"></div>
+                </div>
+            </li>
+            <li style="margin-right: 0;">
+                <div class="jiaobiao">
+                    <span>热销</span>
+                </div>
+                <div class="images">
+                    <p>封面图260*160</p>
+                </div>
+                <div class="title">
+                    <h3>显示器支架悬臂式</h3>
+                    <p class="price">
+                        <span>￥158.00</span>
+                        <del>￥228.00</del>
+                    </p>
+                    <a href="#">查看详情</a>
+                    <div class="triangle"></div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>
